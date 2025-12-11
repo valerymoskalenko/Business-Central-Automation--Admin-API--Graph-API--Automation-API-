@@ -1,0 +1,8 @@
+# Ignore local environment secrets
+.env
+
+# Node/PowerShell editor cruft
+*.ps1xml
+*.pssc
+Thumbs.db
+.DS_Store
